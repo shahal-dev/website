@@ -8,7 +8,7 @@ links:
   - label: ORCID 0009-0001-5495-2619
     url: https://orcid.org/0009-0001-5495-2619
   - label: Google Scholar
-    url: https://scholar.google.com/citations?hl=en&user=NewZCTsAAAAJ
+    url: https://scholar.google.com/citations?user=ZlusDfAAAAAJ&hl=en
   - label: github.com/shahal-dev
     url: https://github.com/shahal-dev
   - label: LinkedIn
@@ -114,7 +114,7 @@ publications:
     authors: M. S. H. Shahal
     venue: Undergraduate thesis, Independent University, Bangladesh
     date: "2025"
-    url: https://scholar.google.com/citations?hl=en&user=NewZCTsAAAAJ
+    url: https://scholar.google.com/citations?user=ZlusDfAAAAAJ&hl=en
     compact: false
 
 teaching:

@@ -38,7 +38,7 @@ export default defineAppConfig({
       'aria-label': 'Shahal on LinkedIn'
     }, {
       'icon': 'i-simple-icons-googlescholar',
-      'to': 'https://scholar.google.com/citations?hl=en&user=NewZCTsAAAAJ&view_op=list_works',
+      'to': 'https://scholar.google.com/citations?user=ZlusDfAAAAAJ&hl=en',
       'target': '_blank',
       'aria-label': 'Shahal on Google Scholar'
     }, {
