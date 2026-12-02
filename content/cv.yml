@@ -37,7 +37,7 @@ experience:
     date: Jan 2026 – Present
     compact: true
     details:
-      - Extend the RGC deep-learning radio-AGN classifier to jointly classify sFRI and sFRII sources within a unified model.
+      - Develop RGC III, an advanced eight-class radio-AGN morphology classifier cross-learned across multiple radio frequencies.
       - Develop a Python pipeline for generating spatially resolved temperature maps from Chandra X-ray observations of galaxy clusters.
       - Support the evaluation of scientific instruments and technical planning for the centre's observatory facilities.
   - organisation: Center for Astronomy, Space Science and Astrophysics (CASSA), IUB
@@ -96,16 +96,16 @@ education:
 publications:
   - title: "RGC: a radio AGN classifier based on deep learning. I. A semi-supervised multiclass model for VLA images"
     authors: M. S. Hossain, M. S. H. Shahal, A. Khan, K. M. B. Asad, P. Saikia, F. Akter, A. Ali et al.
-    venue: Accepted, pending publication — arXiv:2510.22190
+    venue: "Astronomy & Astrophysics (in press) — doi:10.1051/0004-6361/202557828 · arXiv:2510.22190"
     date: "2025"
-    url: https://arxiv.org/abs/2510.22190
+    url: https://doi.org/10.1051/0004-6361/202557828
     compact: true
-  - title: "RGC: a radio AGN classifier based on deep learning. II. A new annotation toolkit and multi-frequency dataset"
+  - title: "RGC: a radio AGN classifier based on deep learning. II. A population study of bent radio AGNs and the effect of cluster environment on tail bending"
     authors: ""
     venue: In preparation
     date: "2026"
     compact: false
-  - title: "RGC: a radio AGN classifier based on deep learning. III. The effect of cluster environment on the bending of radio tails"
+  - title: "RGC: a radio AGN classifier based on deep learning. III. An eight-class, multi-frequency cross-learned morphology classifier"
     authors: ""
     venue: In preparation
     date: "2026"
@@ -155,15 +155,15 @@ awards:
 
 projects:
   - title: RGC — Radio Galaxy Classifier
-    detail: Three-part radio-astronomy programme combining semi-supervised classification of VLA radio galaxies, annotation and multi-frequency dataset development, and the study of environmental effects on bent radio tails.
+    detail: Three-part radio-astronomy programme combining semi-supervised classification of VLA radio galaxies, a population study of environmental effects on bent radio tails, and an eight-class multi-frequency cross-learned classifier.
     supervisor: Dr Khan Muhammad Bin Asad
     items:
       - title: RGC I
         description: A semi-supervised multiclass model for VLA images.
       - title: RGC II
-        description: A new annotation toolkit and multi-frequency dataset.
+        description: A population study of bent radio AGNs and the effect of cluster environment on tail bending.
       - title: RGC III
-        description: The effect of cluster environment on the bending of radio tails.
+        description: An advanced eight-class morphology classifier, cross-learned across multiple radio frequencies.
     compact: true
   - title: MIMIC — Galaxy Cluster X-ray Temperature Mapping
     detail: Spatially resolved analysis of the intracluster medium using Chandra observations.
